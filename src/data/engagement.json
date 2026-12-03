@@ -78,6 +78,27 @@
         "comments": 0
       }
     },
+    "agentic-transformation-advisor": {
+      "microsoft": {
+        "rating": 1,
+        "comments": 0,
+        "discussions": [
+          {
+            "number": 459,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/459"
+          }
+        ]
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 1,
+        "comments": 0
+      }
+    },
     "ai-demo-assistant": {
       "microsoft": {
         "rating": 0,
@@ -661,6 +682,27 @@
         "comments": 2
       }
     },
+    "monte-carlo-analysis": {
+      "microsoft": {
+        "rating": 1,
+        "comments": 0,
+        "discussions": [
+          {
+            "number": 462,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/462"
+          }
+        ]
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 1,
+        "comments": 0
+      }
+    },
     "powerpoint-deck-designer": {
       "microsoft": {
         "rating": 0,
@@ -937,6 +979,27 @@
           {
             "number": 276,
             "url": "https://github.com/microsoft/cat-agent-skills/discussions/276"
+          }
+        ]
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 1,
+        "comments": 0
+      }
+    },
+    "template-based-document-generation": {
+      "microsoft": {
+        "rating": 1,
+        "comments": 0,
+        "discussions": [
+          {
+            "number": 461,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/461"
           }
         ]
       },
