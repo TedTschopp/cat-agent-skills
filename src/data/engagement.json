@@ -3,7 +3,7 @@
   "repositories": {
     "microsoft": {
       "repository": "microsoft/cat-agent-skills",
-      "stars": 124
+      "stars": 125
     },
     "local": {
       "repository": "TedTschopp/cat-agent-skills",
@@ -994,7 +994,7 @@
     },
     "template-based-document-generation": {
       "microsoft": {
-        "rating": 1,
+        "rating": 3,
         "comments": 0,
         "discussions": [
           {
@@ -1009,7 +1009,7 @@
         "discussions": []
       },
       "total": {
-        "rating": 1,
+        "rating": 3,
         "comments": 0
       }
     },
