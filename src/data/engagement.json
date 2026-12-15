@@ -3,7 +3,7 @@
   "repositories": {
     "microsoft": {
       "repository": "microsoft/cat-agent-skills",
-      "stars": 128
+      "stars": 129
     },
     "local": {
       "repository": "TedTschopp/cat-agent-skills",
@@ -835,8 +835,8 @@
     },
     "rich-html-presentation": {
       "microsoft": {
-        "rating": 4,
-        "comments": 0,
+        "rating": 5,
+        "comments": 2,
         "discussions": [
           {
             "number": 145,
@@ -862,8 +862,8 @@
         "discussions": []
       },
       "total": {
-        "rating": 4,
-        "comments": 0
+        "rating": 5,
+        "comments": 2
       }
     },
     "root-cause-analysis": {
@@ -1095,6 +1095,27 @@
       "total": {
         "rating": 2,
         "comments": 2
+      }
+    },
+    "work-iq-sphere": {
+      "microsoft": {
+        "rating": 1,
+        "comments": 0,
+        "discussions": [
+          {
+            "number": 473,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/473"
+          }
+        ]
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 1,
+        "comments": 0
       }
     }
   }
