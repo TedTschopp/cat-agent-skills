@@ -122,7 +122,7 @@
     },
     "ai-usecase-assessment": {
       "microsoft": {
-        "rating": 3,
+        "rating": 4,
         "comments": 0,
         "discussions": [
           {
@@ -136,6 +136,10 @@
           {
             "number": 111,
             "url": "https://github.com/microsoft/cat-agent-skills/discussions/111"
+          },
+          {
+            "number": 476,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/476"
           }
         ]
       },
@@ -145,7 +149,7 @@
         "discussions": []
       },
       "total": {
-        "rating": 3,
+        "rating": 4,
         "comments": 0
       }
     },
