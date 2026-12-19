@@ -915,11 +915,15 @@
     "scrollytelling-data": {
       "microsoft": {
         "rating": 10,
-        "comments": 5,
+        "comments": 7,
         "discussions": [
           {
             "number": 185,
             "url": "https://github.com/microsoft/cat-agent-skills/discussions/185"
+          },
+          {
+            "number": 480,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/480"
           }
         ]
       },
@@ -930,7 +934,7 @@
       },
       "total": {
         "rating": 10,
-        "comments": 5
+        "comments": 7
       }
     },
     "sharepoint-site-kit": {
