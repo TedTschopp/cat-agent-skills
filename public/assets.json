@@ -3593,13 +3593,17 @@
     "legacyPaths": [],
     "featured": false,
     "version": "1.0.0",
-    "rating": 3,
+    "rating": 4,
     "downloads": 133,
     "engagement": {
       "microsoft": {
-        "rating": 3,
+        "rating": 4,
         "comments": 0,
         "discussions": [
+          {
+            "number": 476,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/476"
+          },
           {
             "number": 111,
             "url": "https://github.com/microsoft/cat-agent-skills/discussions/111"
@@ -3620,7 +3624,7 @@
         "discussions": []
       },
       "total": {
-        "rating": 3,
+        "rating": 4,
         "comments": 0
       }
     },
@@ -19087,13 +19091,18 @@
     "legacyPaths": [],
     "featured": false,
     "version": "1.0.0",
-    "rating": 0,
+    "rating": 1,
     "downloads": 0,
     "engagement": {
       "microsoft": {
-        "rating": 0,
+        "rating": 1,
         "comments": 0,
-        "discussions": []
+        "discussions": [
+          {
+            "number": 462,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/462"
+          }
+        ]
       },
       "local": {
         "rating": 0,
@@ -19101,7 +19110,7 @@
         "discussions": []
       },
       "total": {
-        "rating": 0,
+        "rating": 1,
         "comments": 0
       }
     },
@@ -23418,12 +23427,12 @@
     "legacyPaths": [],
     "featured": false,
     "version": "1.2.0",
-    "rating": 4,
+    "rating": 5,
     "downloads": 110,
     "engagement": {
       "microsoft": {
-        "rating": 4,
-        "comments": 0,
+        "rating": 5,
+        "comments": 2,
         "discussions": [
           {
             "number": 395,
@@ -23449,8 +23458,8 @@
         "discussions": []
       },
       "total": {
-        "rating": 4,
-        "comments": 0
+        "rating": 5,
+        "comments": 2
       }
     },
     "variables": [],
@@ -24957,8 +24966,12 @@
     "engagement": {
       "microsoft": {
         "rating": 10,
-        "comments": 5,
+        "comments": 7,
         "discussions": [
+          {
+            "number": 480,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/480"
+          },
           {
             "number": 185,
             "url": "https://github.com/microsoft/cat-agent-skills/discussions/185"
@@ -24972,7 +24985,7 @@
       },
       "total": {
         "rating": 10,
-        "comments": 5
+        "comments": 7
       }
     },
     "variables": [],
@@ -27592,13 +27605,18 @@
     "legacyPaths": [],
     "featured": false,
     "version": "3.8.0",
-    "rating": 0,
+    "rating": 3,
     "downloads": 0,
     "engagement": {
       "microsoft": {
-        "rating": 0,
+        "rating": 3,
         "comments": 0,
-        "discussions": []
+        "discussions": [
+          {
+            "number": 461,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/461"
+          }
+        ]
       },
       "local": {
         "rating": 0,
@@ -27606,7 +27624,7 @@
         "discussions": []
       },
       "total": {
-        "rating": 0,
+        "rating": 3,
         "comments": 0
       }
     },
@@ -30400,13 +30418,18 @@
     "legacyPaths": [],
     "featured": false,
     "version": "2.0.0",
-    "rating": 0,
+    "rating": 1,
     "downloads": 0,
     "engagement": {
       "microsoft": {
-        "rating": 0,
+        "rating": 1,
         "comments": 0,
-        "discussions": []
+        "discussions": [
+          {
+            "number": 473,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/473"
+          }
+        ]
       },
       "local": {
         "rating": 0,
@@ -30414,7 +30437,7 @@
         "discussions": []
       },
       "total": {
-        "rating": 0,
+        "rating": 1,
         "comments": 0
       }
     },
