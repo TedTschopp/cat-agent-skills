@@ -43,6 +43,20 @@ test("unpacked Cowork manifests use existing plugin validation and retain nested
   assert.equal(result.skills[0].name, "sample-skill");
 });
 
+test("Cowork accepts catalog manifest versions and rejects unknown versions", t => {
+  const { folder, manifest } = fixture(t);
+  for (const version of ["1.28", "1.29", "devPreview", "9.99"]) {
+    writeFileSync(join(folder, "manifest.json"), JSON.stringify({ ...manifest, manifestVersion: version }));
+    const result = validatePluginFiles(loadSubmission(folder).pluginFiles!, "sample");
+    if (version === "9.99") {
+      assert.equal(result.ok, false);
+      assert.match(result.problems.join(" "), /manifestVersion/);
+    } else {
+      assert.deepEqual(result.problems, [], version);
+    }
+  }
+});
+
 test("malformed and unsafe plugin manifests fail plugin validation", t => {
   const { folder, manifest } = fixture(t);
   writeFileSync(join(folder, "manifest.json"), "invalid JSON");
