@@ -1,12 +1,12 @@
 /**
  * Validate a Cowork plugin (an M365 app package) thoroughly.
  *
- * A plugin is a `.zip` whose ROOT holds a `manifest.json` (Unified M365 app
+ * A plugin's unpacked ROOT holds a `manifest.json` (Unified M365 app
  * manifest), `color.png` / `outline.png` icons, and a `skills/` tree with one or
  * more Agent Skills. Unlike a single cross-platform skill, a plugin runs only on
  * Copilot Cowork.
  *
- * This module inspects the exploded zip files (never the filesystem) so the same
+ * This module inspects enumerated files (never the filesystem) so the same
  * rules run at submission time and in CI. It returns the parsed manifest plus a
  * digest of the contained skills/connectors, which the importer uses to
  * synthesize the gallery detail page.
@@ -44,10 +44,8 @@ const MANIFEST_NAME = "manifest.json";
 const SKILL_NAME = "skill.md"; // compared lowercased
 const KEBAB = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const GUID = /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$/;
-// Cowork's agentSkills/agentConnectors are a preview manifest feature, so the
-// conversion script and real-world packages emit "devPreview"; the published
-// docs reference the stable "1.28". Accept either.
-const ACCEPTED_MANIFEST_VERSIONS = ["1.28", "devPreview"];
+// Keep the explicit version list in sync with Microsoft's catalog validator.
+const ACCEPTED_MANIFEST_VERSIONS = ["1.28", "1.29", "devPreview"];
 // Companion-file limits (per skill), from the Cowork plugin docs.
 const MAX_COMPANION_FILES = 20;
 const MAX_COMPANION_BYTES = 5 * 1024 * 1024;

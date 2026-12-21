@@ -167,7 +167,7 @@ Write the agent instructions here as Markdown — this body becomes the
 {
   "name": "My Great Skill",
   "description": "One-line catalog summary shown on the card and detail page.",
-  "platforms": ["Cowork", "Copilot Studio", "Scout"],
+  "platforms": ["Cowork", "Copilot Studio", "Scout", "Codex"],
   "tags": ["productivity", "automation"],
   "author": "Your Name",
   "authorUrl": "https://example.com",
@@ -176,14 +176,16 @@ Write the agent instructions here as Markdown — this body becomes the
 ```
 
 > `name`, `description`, `platforms`, and `tags` are required (`platforms` must be
-> one or more of `Cowork`, `Copilot Studio`, `Scout`). PRs run a build check that
+> one or more of `Cowork`, `Copilot Studio`, `Scout`, `Codex`). PRs run a build check that
 > validates every skill against the schema.
 
 > Besides single skills, you can submit a **Scout automation** (a `.json` export,
 > Scout-only). It drops into `submissions/<slug>/` the same way and is
-> auto-detected by its payload. (Cowork plugins and Scout automation installers
-> were `.zip` packages and are **no longer accepted** — `.zip` payloads have
-> been retired; existing ones stay published.) See
+> auto-detected by its payload. Cowork plugins are accepted as unpacked folders
+> containing a root `manifest.json`, icons, and their `skills/` tree. They use the
+> existing plugin validator and deterministic bundle writer. Do not combine a
+> plugin with another payload type. New plugin/automation-installer `.zip`
+> submissions remain retired; grandfathered packages stay published. See
 > [`submissions/README.md`](submissions/README.md) for the details.
 
 ## Project Structure
@@ -245,3 +247,11 @@ they are used. See
 ## License
 
 [MIT](LICENSE)
+
+## Shared TedT.org Navigation
+
+The global header loads `https://tedt.org/assets/global-header/v1/header.js`. Menu changes belong in the TedT.org repository, rather than in this site. The small local fallback and pre-paint bootstrap keep navigation and appearance usable while loading. The shared `tedt-appearance` cookie and `tedt:theme-change` event synchronize appearance; keep local site navigation and application controls separate. See https://tedt.org/docs/global-header.md for the embed contract.
+
+## Shared Visitor Analytics
+
+Published HTML uses the deferred TedT.org analytics v1 runtime for GA4, Microsoft Clarity, and Cloudflare Web Analytics. Authentication/payment operations, API responses, and independent downloads are excluded. Run `python3 scripts/site_analytics.py dist --mode standard --check` on the final publication directory. Configuration and the integration contract are maintained at https://github.com/TedTschopp/tedt.org/blob/main/docs/analytics.md.
