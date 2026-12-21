@@ -32,16 +32,18 @@ function removeFinalBlankLines(source) {
 export function normalizeMarkdownWhitespace(source) {
   const tree = markdownToMdast(source);
   const protectedLines = new Set();
+  const hardBreaks = new Set();
   function visit(node) {
     if (PROTECTED_NODES.has(node.type) && node.position) {
-      // Parser offsets count Unicode code points, not JavaScript UTF-16 units.
-      // Protect complete lines, including prose sharing a line with inline code.
-      for (let line = node.position.start.line; line <= node.position.end.line; line++) {
+      // Spaces after the closing backtick are prose. Keep every line ending
+      // inside a multiline code span, and all lines of code and HTML blocks.
+      const last = node.position.end.line - (node.type === "inlineCode" ? 1 : 0);
+      for (let line = node.position.start.line; line <= last; line++) {
         protectedLines.add(line);
       }
     }
     if (node.type === "break" && node.position) {
-      protectedLines.add(node.position.start.line);
+      hardBreaks.add(node.position.start.line);
     }
     for (const child of node.children ?? []) visit(child);
   }
@@ -49,11 +51,12 @@ export function normalizeMarkdownWhitespace(source) {
 
   const parts = source.split(/(\r\n|\n|\r)/);
   for (let index = 0; index < parts.length; index += 2) {
-    if (protectedLines.has(index / 2 + 1)) continue;
-    // Two spaces can mark a hard break only on a line containing text. A blank
-    // separator inside a list can safely lose its incidental indentation.
-    if (/\S/.test(parts[index]) && / {2,}$/.test(parts[index])) continue;
-    parts[index] = parts[index].replace(/[\t ]+$/, "");
+    const line = index / 2 + 1;
+    if (protectedLines.has(line)) continue;
+    // CommonMark also represents a hard break with a backslash. Use that
+    // spelling only for parser-confirmed breaks and verify the AST below.
+    const ending = hardBreaks.has(line) && / {2,}$/.test(parts[index]) ? "\\" : "";
+    parts[index] = parts[index].replace(/[\t ]+$/, ending);
   }
   const normalized = removeFinalBlankLines(parts.join(""));
   if (normalized === source) return source;
@@ -120,14 +123,16 @@ export function normalizeNewSubmissionMarkdown(files, logger = () => {}) {
     const format = /\.(?:md|markdown)$/i.test(file.relativePath)
       ? "Markdown"
       : /\.json$/i.test(file.relativePath) ? "JSON"
-      : /\.py$/i.test(file.relativePath) ? "Python" : undefined;
+      : /\.py$/i.test(file.relativePath) ? "Python"
+      : /(?:^|\/)OFL\.txt$/i.test(file.relativePath) ? "font license" : undefined;
     if (!format) return file;
     const source = file.data.toString("utf8");
     if (source.includes("\0") || !Buffer.from(source, "utf8").equals(file.data)) return file;
     const normalized = format === "Markdown"
       ? normalizeMarkdownWhitespace(source)
       : format === "JSON" ? normalizeJsonWhitespace(source)
-      : normalizePythonWhitespace(source);
+      : format === "Python" ? normalizePythonWhitespace(source)
+      : source.replace(/[ \t]+(?=\r\n|\n|\r|$)/g, "");
     if (normalized === source) return file;
     logger(`Normalized accidental ${format} whitespace: ${file.relativePath}`);
     return { ...file, data: Buffer.from(normalized, "utf8") };

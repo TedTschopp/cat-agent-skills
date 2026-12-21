@@ -235,12 +235,19 @@ test("Python cleanup and CRLF CSV records pass the real staged gate without weak
   write(repo, `${prefix}/metadata.json`, '{"name":"Source Formats"}\n');
   write(repo, `${prefix}/SKILL.md`, "Instructions\n");
   write(repo, `${prefix}/assets/sample.csv`, csv);
+  write(repo, `${prefix}/README.md`, "Planner  \n\nUse `Title ID` from the report. \n");
+  write(repo, `${prefix}/guide.md`, "1. **Summary**  \n   Show the metrics.\n");
+  write(repo, `${prefix}/assets/fonts/Sample/OFL.txt`, "SIL OPEN FONT LICENSE\nText, \ncontinued.\n");
   write(repo, `${prefix}/scripts/classify.py`, "def classify():\n    why = [] \n    return why\n");
   git(repo, "add", "."); git(repo, "commit", "-m", "upstream source formats");
   const upstreamRef = git(repo, "rev-parse", "HEAD");
   git(repo, "switch", "main");
   syncUpstreamSubmissions({ repoRoot: repo, upstreamRef, logger: () => {} });
   assert.equal(readFileSync(join(repo, prefix, "assets/sample.csv"), "utf8"), csv);
+  assert.equal(readFileSync(join(repo, prefix, "README.md"), "utf8"), "Planner\n\nUse `Title ID` from the report.\n");
+  assert.equal(readFileSync(join(repo, prefix, "guide.md"), "utf8"), "1. **Summary**\\\n   Show the metrics.\n");
+  assert.equal(readFileSync(join(repo, prefix, "assets/fonts/Sample/OFL.txt"), "utf8"),
+    "SIL OPEN FONT LICENSE\nText,\ncontinued.\n");
   assert.equal(readFileSync(join(repo, prefix, "scripts/classify.py"), "utf8"), "def classify():\n    why = []\n    return why\n");
   git(repo, "add", prefix);
   const rule = "core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol";

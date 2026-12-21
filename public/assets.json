@@ -2380,6 +2380,112 @@
     }
   },
   {
+    "kind": "plugin",
+    "kindLabel": "Plugin",
+    "slug": "agent-consolidation-planner",
+    "name": "Agent Consolidation Planner",
+    "title": "Agent Consolidation Planner",
+    "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "AI and Agents",
+      "Governance, Risk, and Compliance"
+    ],
+    "tags": [
+      "agent-inventory",
+      "governance",
+      "consolidation",
+      "agent-discovery",
+      "csv"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Alex Clark",
+      "url": "https://github.com/alexc-MSFT",
+      "github": "alexc-MSFT",
+      "avatar": null
+    },
+    "dates": {
+      "created": null,
+      "updated": null
+    },
+    "entrypoint": "manifest.json",
+    "payloadPaths": [
+      "bundles/agent-consolidation-planner.zip"
+    ],
+    "payloads": [
+      {
+        "path": "manifest.json",
+        "downloadPath": "bundles/agent-consolidation-planner.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/agent-consolidation-planner.zip",
+    "downloadPath": "bundles/agent-consolidation-planner.zip",
+    "canonicalPath": "/skills/agent-consolidation-planner/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.5.5",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #5B47E0 0%, #5B47E0 100%)",
+      "fallbackInitials": "AC"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/agent-consolidation-planner",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
     "kind": "skill",
     "kindLabel": "Agent Skill",
     "slug": "agent-evaluation-designer",
@@ -2804,6 +2910,118 @@
       "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
       "sourceCommit": null,
       "sourcePath": "submissions/agent-red-team",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
+    "slug": "agentic-transformation-advisor",
+    "name": "Agentic Transformation Advisor",
+    "title": "Agentic Transformation Advisor",
+    "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "AI and Agents"
+    ],
+    "tags": [
+      "agents",
+      "adoption",
+      "maturity-model",
+      "center-of-excellence",
+      "transformation",
+      "strategy",
+      "microsoft-learn"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Manuela Pichler",
+      "url": "https://github.com/manuelap-msft",
+      "github": "manuelap-msft",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-11-24T00:00:00.000Z",
+      "updated": "2026-11-24T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/agentic-transformation-advisor.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/agentic-transformation-advisor.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/agentic-transformation-advisor.zip",
+    "downloadPath": "bundles/agentic-transformation-advisor.zip",
+    "canonicalPath": "/skills/agentic-transformation-advisor/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 1,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 1,
+        "comments": 0,
+        "discussions": [
+          {
+            "number": 459,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/459"
+          }
+        ]
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 1,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #00a9e0 0%, #00a9e0 100%)",
+      "fallbackInitials": "AT"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/agentic-transformation-advisor",
       "sourceUrl": null,
       "sourceFileSha256": null,
       "sourcePromptSha256": null,
@@ -12369,6 +12587,113 @@
   {
     "kind": "skill",
     "kindLabel": "Agent Skill",
+    "slug": "copilot-api-plugin-readiness",
+    "name": "Copilot API Plugin Readiness",
+    "title": "Copilot API Plugin Readiness",
+    "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "AI and Agents"
+    ],
+    "tags": [
+      "api-plugin",
+      "openapi",
+      "declarative-agent",
+      "microsoft-365-copilot",
+      "actions",
+      "authentication",
+      "schema"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Elliot Margot",
+      "url": "https://e-margot.ch",
+      "github": "OwnOptic",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-11-25T00:00:00.000Z",
+      "updated": "2026-11-25T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/copilot-api-plugin-readiness.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/copilot-api-plugin-readiness.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/copilot-api-plugin-readiness.zip",
+    "downloadPath": "bundles/copilot-api-plugin-readiness.zip",
+    "canonicalPath": "/skills/copilot-api-plugin-readiness/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #00a9e0 0%, #00a9e0 100%)",
+      "fallbackInitials": "CA"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/copilot-api-plugin-readiness",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
     "slug": "cowork-plugin-engineer",
     "name": "Copilot Cowork Plugin Engineer",
     "title": "Copilot Cowork Plugin Engineer",
@@ -21106,6 +21431,113 @@
   {
     "kind": "skill",
     "kindLabel": "Agent Skill",
+    "slug": "pptx-template-applier",
+    "name": "PowerPoint Template Applier",
+    "title": "PowerPoint Template Applier",
+    "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Design and Media"
+    ],
+    "tags": [
+      "powerpoint",
+      "branding",
+      "template",
+      "slides",
+      "design",
+      "rebrand",
+      "visual-qa"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Manuela Pichler",
+      "url": "https://github.com/manuelap-msft",
+      "github": "manuelap-msft",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-11-25T00:00:00.000Z",
+      "updated": "2026-11-25T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/pptx-template-applier.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/pptx-template-applier.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/pptx-template-applier.zip",
+    "downloadPath": "bundles/pptx-template-applier.zip",
+    "canonicalPath": "/skills/pptx-template-applier/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #e86027 0%, #e86027 100%)",
+      "fallbackInitials": "PT"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/pptx-template-applier",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
     "slug": "presentation-talk-track-builder",
     "name": "Presentation Talk Track Builder",
     "title": "Presentation Talk Track Builder",
@@ -24697,6 +25129,111 @@
     }
   },
   {
+    "kind": "plugin",
+    "kindLabel": "Plugin",
+    "slug": "sales-for-cowork",
+    "name": "Sales",
+    "title": "Sales",
+    "description": "Delegate sales work and turn customer context into action with Copilot Cowork.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Business and Strategy",
+      "Design and Media"
+    ],
+    "tags": [
+      "sales",
+      "pipeline",
+      "customer-engagement",
+      "presentations"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "github": "microsoft",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-10-31T00:00:00.000Z",
+      "updated": "2026-11-24T00:00:00.000Z"
+    },
+    "entrypoint": "manifest.json",
+    "payloadPaths": [
+      "bundles/sales-for-cowork.zip"
+    ],
+    "payloads": [
+      {
+        "path": "manifest.json",
+        "downloadPath": "bundles/sales-for-cowork.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/sales-for-cowork.zip",
+    "downloadPath": "bundles/sales-for-cowork.zip",
+    "canonicalPath": "/skills/sales-for-cowork/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.3",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #00a9e0 0%, #00a9e0 100%)",
+      "fallbackInitials": "SA"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/sales-for-cowork",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
     "kind": "skill",
     "kindLabel": "Agent Skill",
     "slug": "sales-progress-update",
@@ -25130,6 +25667,109 @@
     }
   },
   {
+    "kind": "plugin",
+    "kindLabel": "Plugin",
+    "slug": "service-for-cowork",
+    "name": "Service",
+    "title": "Service",
+    "description": "Investigate, respond, and resolve customer needs faster.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Knowledge, Learning, and Research"
+    ],
+    "tags": [
+      "customer-service",
+      "case-management",
+      "knowledge"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "github": "microsoft",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-10-31T00:00:00.000Z",
+      "updated": "2026-11-24T00:00:00.000Z"
+    },
+    "entrypoint": "manifest.json",
+    "payloadPaths": [
+      "bundles/service-for-cowork.zip"
+    ],
+    "payloads": [
+      {
+        "path": "manifest.json",
+        "downloadPath": "bundles/service-for-cowork.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/service-for-cowork.zip",
+    "downloadPath": "bundles/service-for-cowork.zip",
+    "canonicalPath": "/skills/service-for-cowork/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.1",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #e86027 0%, #e86027 100%)",
+      "fallbackInitials": "SE"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/service-for-cowork",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
     "kind": "skill",
     "kindLabel": "Agent Skill",
     "slug": "sharepoint-file-creation",
@@ -25434,6 +26074,120 @@
       "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
       "sourceCommit": null,
       "sourcePath": "submissions/sharepoint-list-insight-report-generator",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
+    "slug": "sharepoint-site-kit",
+    "name": "SharePoint Site Kit",
+    "title": "SharePoint Site Kit",
+    "description": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Design and Media"
+    ],
+    "tags": [
+      "sharepoint",
+      "html",
+      "site-pages",
+      "branding",
+      "landing-page",
+      "list-view",
+      "program-management",
+      "design",
+      "dark-mode"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Manuela Pichler",
+      "url": "https://github.com/manuelap-msft",
+      "github": "manuelap-msft",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-11-24T00:00:00.000Z",
+      "updated": "2026-11-24T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/sharepoint-site-kit.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/sharepoint-site-kit.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/sharepoint-site-kit.zip",
+    "downloadPath": "bundles/sharepoint-site-kit.zip",
+    "canonicalPath": "/skills/sharepoint-site-kit/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.3.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": [
+          {
+            "number": 477,
+            "url": "https://github.com/microsoft/cat-agent-skills/discussions/477"
+          }
+        ]
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #00a9e0 0%, #00a9e0 100%)",
+      "fallbackInitials": "SS"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/sharepoint-site-kit",
       "sourceUrl": null,
       "sourceFileSha256": null,
       "sourcePromptSha256": null,
@@ -30262,6 +31016,110 @@
   {
     "kind": "skill",
     "kindLabel": "Agent Skill",
+    "slug": "wild-fonts-showcase",
+    "name": "Wild Fonts Showcase",
+    "title": "Wild Fonts Showcase",
+    "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Design and Media"
+    ],
+    "tags": [
+      "pdf",
+      "typography",
+      "design",
+      "fonts"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Copilot Studio"
+    ],
+    "author": {
+      "name": "Adi Leibowitz",
+      "url": "https://github.com/adilei",
+      "github": "adilei",
+      "avatar": null
+    },
+    "dates": {
+      "created": null,
+      "updated": null
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/wild-fonts-showcase.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/wild-fonts-showcase.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/wild-fonts-showcase.zip",
+    "downloadPath": "bundles/wild-fonts-showcase.zip",
+    "canonicalPath": "/skills/wild-fonts-showcase/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #e86027 0%, #e86027 100%)",
+      "fallbackInitials": "WF"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/wild-fonts-showcase",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
     "slug": "work-iq-signalboard",
     "name": "Work IQ Signalboard",
     "title": "Work IQ Signalboard",
@@ -30569,6 +31427,113 @@
       "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
       "sourceCommit": null,
       "sourcePath": "submissions/work-order-assist",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
+    "slug": "workshop-pack-builder",
+    "name": "Workshop Pack Builder",
+    "title": "Workshop Pack Builder",
+    "description": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Knowledge, Learning, and Research"
+    ],
+    "tags": [
+      "workshop",
+      "training",
+      "facilitation",
+      "learning-design",
+      "slide-deck",
+      "exercises",
+      "branding"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Manuela Pichler",
+      "url": "https://github.com/manuelap-msft",
+      "github": "manuelap-msft",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-11-24T00:00:00.000Z",
+      "updated": "2026-11-24T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/workshop-pack-builder.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/workshop-pack-builder.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/workshop-pack-builder.zip",
+    "downloadPath": "bundles/workshop-pack-builder.zip",
+    "canonicalPath": "/skills/workshop-pack-builder/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #e86027 0%, #e86027 100%)",
+      "fallbackInitials": "WP"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/workshop-pack-builder",
       "sourceUrl": null,
       "sourceFileSha256": null,
       "sourcePromptSha256": null,
