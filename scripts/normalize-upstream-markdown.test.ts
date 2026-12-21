@@ -24,6 +24,9 @@ test("cleans prose while preserving Markdown meaning, code, and CRLF bytes", () 
   expected[4] = "# Heading";
   expected[6] = "🙂 Prose with a stray space";
   expected[7] = "continues here";
+  expected[9] = "A hard break\\";
+  expected[22] = "Inline `code ` and prose";
+  expected[25] = "continues`";
   const result = normalizeMarkdownWhitespace(source);
   assert.equal(result, expected.join("\r\n"));
   assert.equal(normalizeMarkdownWhitespace(result), result);
@@ -48,10 +51,25 @@ test("cleans blank prose lines and final blank lines while retaining hard breaks
     " \t ",
     "",
   ].join("\r\n");
-  const expected = source.replace("     \r\n", "\r\n").replace(/ \t \r\n$/, "");
+  const expected = source.replace("     \r\n", "\r\n").replace(/ \t \r\n$/, "")
+    .replace("break  ", "break\\");
   const result = normalizeMarkdownWhitespace(source);
   assert.equal(result, expected);
   assert.equal(normalizeMarkdownWhitespace(result), result);
+});
+
+test("new font licenses keep their wording, line endings and source claims", () => {
+  const license = "SIL OPEN FONT LICENSE\r\nincluding any derivative works, \r\ncan be bundled.\r\n";
+  const files = [
+    { relativePath: "metadata.json", data: Buffer.from("{}") },
+    { relativePath: "assets/fonts/Rubik/OFL.txt", data: Buffer.from(license) },
+    { relativePath: "other.txt", data: Buffer.from(license) },
+  ];
+  const result = normalizeNewSubmissionMarkdown(files);
+  assert.equal(result[1].data.toString(), license.replace(", ", ","));
+  assert.equal(result[2], files[2]);
+  files[0].data = Buffer.from('{"provenance":{}}');
+  assert.deepEqual(normalizeNewSubmissionMarkdown(files), files);
 });
 
 test("normalizes valid JSON formatting without reserializing values or line endings", () => {
