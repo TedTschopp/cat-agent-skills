@@ -14498,6 +14498,112 @@
   {
     "kind": "skill",
     "kindLabel": "Agent Skill",
+    "slug": "dataverse-schema-reviewer",
+    "name": "Dataverse Schema Reviewer",
+    "title": "Dataverse Schema Reviewer",
+    "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Architecture and Engineering"
+    ],
+    "tags": [
+      "dataverse",
+      "power-platform",
+      "schema",
+      "data-modeling",
+      "architecture"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Copilot Studio",
+      "Cowork"
+    ],
+    "author": {
+      "name": "sapanpatel1230",
+      "url": "https://github.com/sapanpatel1230",
+      "github": "sapanpatel1230",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-12-03T00:00:00.000Z",
+      "updated": "2026-12-14T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/dataverse-schema-reviewer.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/dataverse-schema-reviewer.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/dataverse-schema-reviewer.zip",
+    "downloadPath": "bundles/dataverse-schema-reviewer.zip",
+    "canonicalPath": "/skills/dataverse-schema-reviewer/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #e86027 0%, #e86027 100%)",
+      "fallbackInitials": "DS"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/dataverse-schema-reviewer",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
     "slug": "lookup-dataverse-table",
     "name": "Dataverse Table Lookup",
     "title": "Dataverse Table Lookup",
