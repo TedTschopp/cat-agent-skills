@@ -3039,6 +3039,115 @@
   {
     "kind": "skill",
     "kindLabel": "Agent Skill",
+    "slug": "agentic-company-verification",
+    "name": "agentic-company-verification",
+    "title": "agentic-company-verification",
+    "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Data and Analytics"
+    ],
+    "tags": [
+      "companies-house",
+      "uk",
+      "company-verification",
+      "kyc",
+      "due-diligence",
+      "sic-code",
+      "dataverse",
+      "dynamics-365",
+      "account"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Copilot Studio"
+    ],
+    "author": {
+      "name": "Suneetha Akula",
+      "url": null,
+      "github": null,
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-11-15T00:00:00.000Z",
+      "updated": "2026-11-15T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/agentic-company-verification.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/agentic-company-verification.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/agentic-company-verification.zip",
+    "downloadPath": "bundles/agentic-company-verification.zip",
+    "canonicalPath": "/skills/agentic-company-verification/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.1.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #e86027 0%, #e86027 100%)",
+      "fallbackInitials": "AG"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/agentic-company-verification",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
     "slug": "ai-demo-assistant",
     "name": "AI Demo Assistant",
     "title": "AI Demo Assistant",
@@ -8181,6 +8290,214 @@
   {
     "kind": "skill",
     "kindLabel": "Agent Skill",
+    "slug": "bc-dimensions-policy-designer",
+    "name": "BC Dimensions Policy Designer",
+    "title": "BC Dimensions Policy Designer",
+    "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Industries and Domains"
+    ],
+    "tags": [
+      "business-central",
+      "finance",
+      "dimensions",
+      "configuration"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Fernando Artigas",
+      "url": "https://github.com/fernandoartalf",
+      "github": "fernandoartalf",
+      "avatar": null
+    },
+    "dates": {
+      "created": null,
+      "updated": null
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/bc-dimensions-policy-designer.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/bc-dimensions-policy-designer.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/bc-dimensions-policy-designer.zip",
+    "downloadPath": "bundles/bc-dimensions-policy-designer.zip",
+    "canonicalPath": "/skills/bc-dimensions-policy-designer/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "0.1.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #00a9e0 0%, #00a9e0 100%)",
+      "fallbackInitials": "BD"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/bc-dimensions-policy-designer",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
+    "slug": "bc-posting-setup-troubleshooter",
+    "name": "BC Posting Setup Troubleshooter",
+    "title": "BC Posting Setup Troubleshooter",
+    "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Industries and Domains"
+    ],
+    "tags": [
+      "business-central",
+      "finance",
+      "posting-groups",
+      "troubleshooting"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Fernando Artigas",
+      "url": "https://github.com/fernandoartalf",
+      "github": "fernandoartalf",
+      "avatar": null
+    },
+    "dates": {
+      "created": null,
+      "updated": null
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/bc-posting-setup-troubleshooter.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/bc-posting-setup-troubleshooter.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/bc-posting-setup-troubleshooter.zip",
+    "downloadPath": "bundles/bc-posting-setup-troubleshooter.zip",
+    "canonicalPath": "/skills/bc-posting-setup-troubleshooter/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "0.1.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #00a9e0 0%, #00a9e0 100%)",
+      "fallbackInitials": "BP"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/bc-posting-setup-troubleshooter",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
     "slug": "blog-post-structure-pass",
     "name": "Blog Post Structure Pass",
     "title": "Blog Post Structure Pass",
@@ -9120,6 +9437,110 @@
       "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
       "sourceCommit": null,
       "sourcePath": "submissions/business-case-composer",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
+    "slug": "bc-user-story-discovery",
+    "name": "Business Central User Story Discovery",
+    "title": "Business Central User Story Discovery",
+    "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Planning and Delivery",
+      "Productivity and Automation"
+    ],
+    "tags": [
+      "business-central",
+      "requirements",
+      "productivity"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Copilot Studio"
+    ],
+    "author": {
+      "name": "Fernando Artigas Alfonso",
+      "url": "https://github.com/fernandoartalf",
+      "github": "fernandoartalf",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-11-04T00:00:00.000Z",
+      "updated": "2026-11-04T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/bc-user-story-discovery.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/bc-user-story-discovery.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/bc-user-story-discovery.zip",
+    "downloadPath": "bundles/bc-user-story-discovery.zip",
+    "canonicalPath": "/skills/bc-user-story-discovery/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #00a9e0 0%, #00a9e0 100%)",
+      "fallbackInitials": "BC"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/bc-user-story-discovery",
       "sourceUrl": null,
       "sourceFileSha256": null,
       "sourcePromptSha256": null,
@@ -14498,6 +14919,119 @@
   {
     "kind": "skill",
     "kindLabel": "Agent Skill",
+    "slug": "d365-fo-batch-job-health",
+    "name": "D365 F&O Batch Job Health",
+    "title": "D365 F&O Batch Job Health",
+    "description": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Architecture and Engineering",
+      "Productivity and Automation"
+    ],
+    "tags": [
+      "dynamics-365",
+      "finance-and-operations",
+      "erp",
+      "batch-jobs",
+      "performance",
+      "monitoring",
+      "diagnostics",
+      "operations",
+      "python",
+      "scripts"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Copilot Studio",
+      "Cowork",
+      "Scout"
+    ],
+    "author": {
+      "name": "Brandon Ward",
+      "url": "https://github.com/bwardhitachi",
+      "github": "bwardhitachi",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-12-04T00:00:00.000Z",
+      "updated": "2026-12-04T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/d365-fo-batch-job-health.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/d365-fo-batch-job-health.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/d365-fo-batch-job-health.zip",
+    "downloadPath": "bundles/d365-fo-batch-job-health.zip",
+    "canonicalPath": "/skills/d365-fo-batch-job-health/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #00a9e0 0%, #00a9e0 100%)",
+      "fallbackInitials": "DF"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/d365-fo-batch-job-health",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
     "slug": "dataverse-schema-reviewer",
     "name": "Dataverse Schema Reviewer",
     "title": "Dataverse Schema Reviewer",
@@ -17094,6 +17628,114 @@
       "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
       "sourceCommit": null,
       "sourcePath": "submissions/grab-my-files",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
+    "slug": "hebrew-english-bidi",
+    "name": "Hebrew-English Bidi",
+    "title": "Hebrew-English Bidi",
+    "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Content and Documentation",
+      "Productivity and Automation"
+    ],
+    "tags": [
+      "hebrew",
+      "english",
+      "rtl",
+      "bidi",
+      "documents",
+      "productivity"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork",
+      "Copilot Studio"
+    ],
+    "author": {
+      "name": "Ofir Gavish",
+      "url": "https://github.com/OfirGavish",
+      "github": "OfirGavish",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-10-26T00:00:00.000Z",
+      "updated": "2026-11-17T00:00:00.000Z"
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/hebrew-english-bidi.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/hebrew-english-bidi.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/hebrew-english-bidi.zip",
+    "downloadPath": "bundles/hebrew-english-bidi.zip",
+    "canonicalPath": "/skills/hebrew-english-bidi/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.1",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #e86027 0%, #e86027 100%)",
+      "fallbackInitials": "HB"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/hebrew-english-bidi",
       "sourceUrl": null,
       "sourceFileSha256": null,
       "sourcePromptSha256": null,
@@ -30661,6 +31303,113 @@
       "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
       "sourceCommit": null,
       "sourcePath": "submissions/vendor-contract-risk-review",
+      "sourceUrl": null,
+      "sourceFileSha256": null,
+      "sourcePromptSha256": null,
+      "importedPromptSha256": null,
+      "sourceGuideSha256": null,
+      "importedGuideSha256": null,
+      "sourceFiles": [],
+      "importedFiles": [],
+      "legacyPaths": [],
+      "legacyImage": null,
+      "legacyMetadata": null,
+      "appliedRepairs": []
+    }
+  },
+  {
+    "kind": "skill",
+    "kindLabel": "Agent Skill",
+    "slug": "video-analysis-studio",
+    "name": "Video Analysis Studio",
+    "title": "Video Analysis Studio",
+    "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+    "status": "active",
+    "publicationStatus": "published",
+    "topics": [
+      "Design and Media"
+    ],
+    "tags": [
+      "video",
+      "demo",
+      "talk-track",
+      "narration",
+      "dubbing",
+      "editing",
+      "ffmpeg"
+    ],
+    "keywords": [],
+    "models": [],
+    "compatibility": [],
+    "worksWith": [
+      "Cowork"
+    ],
+    "author": {
+      "name": "Rocky Quach",
+      "url": "https://github.com/rkquach",
+      "github": "rkquach",
+      "avatar": null
+    },
+    "dates": {
+      "created": "2026-12-22T00:00:00.000Z",
+      "updated": null
+    },
+    "entrypoint": "SKILL.md",
+    "payloadPaths": [
+      "bundles/video-analysis-studio.zip"
+    ],
+    "payloads": [
+      {
+        "path": "SKILL.md",
+        "downloadPath": "bundles/video-analysis-studio.zip"
+      }
+    ],
+    "bundleDownloadPath": "bundles/video-analysis-studio.zip",
+    "downloadPath": "bundles/video-analysis-studio.zip",
+    "canonicalPath": "/skills/video-analysis-studio/",
+    "legacyPaths": [],
+    "featured": false,
+    "version": "1.0.0",
+    "rating": 0,
+    "downloads": 0,
+    "engagement": {
+      "microsoft": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "local": {
+        "rating": 0,
+        "comments": 0,
+        "discussions": []
+      },
+      "total": {
+        "rating": 0,
+        "comments": 0
+      }
+    },
+    "variables": [],
+    "series": [],
+    "relatedAssetIds": [],
+    "artwork": {
+      "ready": false,
+      "image": null,
+      "alt": null,
+      "prompt": null,
+      "aspectRatio": null,
+      "width": null,
+      "height": null,
+      "generator": null,
+      "generatedAt": null,
+      "sourceHash": null,
+      "sourceHashVersion": null,
+      "fallbackGradient": "linear-gradient(135deg, #e86027 0%, #e86027 100%)",
+      "fallbackInitials": "VA"
+    },
+    "provenance": {
+      "sourceRepository": "https://github.com/TedTschopp/cat-agent-skills",
+      "sourceCommit": null,
+      "sourcePath": "submissions/video-analysis-studio",
       "sourceUrl": null,
       "sourceFileSha256": null,
       "sourcePromptSha256": null,
