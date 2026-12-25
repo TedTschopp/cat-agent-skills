@@ -6,4 +6,4 @@ Unpack the download as one folder named `ai-ux` in your project's `.agents/skill
 
 Try “Use $ai-ux to review the approval flow. Explain what happens if the recipient changes. Only apply confirmed fixes and test them. Leave anything uncertain for my review.”
 
-The website distinguishes reference pages, illustrations and behavior checks. The initial release has no verified component packages.
+The website distinguishes reference pages, illustrations and behavior checks. For UX176, UX508 and UX555, [compare approval outcomes](https://ai-ux.tedt.org/learn/approval/) and [download the reusable components](https://ai-ux.tedt.org/downloads/approval-components.zip).
