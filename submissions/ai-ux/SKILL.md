@@ -21,6 +21,12 @@ Inspect the target app's design system, tokens, native toolkit and existing beha
 
 For UX176, UX508 and UX555, inspect the record’s web section, conditional exceptions and tested host list. The components ZIP is for reuse. The example apps ZIP is for testing only and contains deliberate failures. Preserve existing controls and tokens first. Where the target already has a suitable dialog, use the headless approval controller. Verify both the side effect and keyboard behavior. A successful local UI test does not verify a real delivery service.
 
+### Privacy and sharing
+
+Use UX270 for optional sharing. UX283 is a retired anti-pattern with a correction only. Its receipt is evidence of a saved choice and cannot authorize sharing. Verify a fresh profile, a previous opt-in, a previous refusal, a cancelled edit and an account change before proposing a repair. Never infer permission from Continue or a screenshot. Preserve confirmed earlier choices for the same scope.
+
+Use UX277 with fictional values. Check the hidden DOM, accessible names, redacted copies, shared preview and focus after hiding. Test a record change, remount and Escape. A visible mask alone cannot prove that a real service filters data. Reuse existing design tokens and controls whenever they meet the behavior checks. Download privacy-components.zip for reusable controls. The example apps include faults for comparison only.
+
 ## Review and correct
 
 1. Reproduce with safe fixtures. Check the initial state, saved choices, accessibility tree, relevant code and resulting state. Include a legitimate lookalike. Screenshots, names and text matches are leads.
