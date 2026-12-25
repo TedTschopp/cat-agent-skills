@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.1.0
+version: 0.2.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -23,6 +23,10 @@ If a newer published release is needed, start at [AI-UX](https://ai-ux.tedt.org/
 ## Build
 
 Inspect the target app's design system, tokens, native toolkit and existing behavior. Reuse what fits, filling only the missing behavior. If it has no system, use available AI-UX components styled to match the app. When no component ships, implement locally from the documented behavior within scope and identify it as local work. Never recommend a discouraged example as the default or migrate a framework to fix a single interaction.
+
+### Web approval components
+
+For UX176, UX508 and UX555, inspect the record’s web section, conditional exceptions and tested host list. The components ZIP is for reuse. The example apps ZIP is for testing only and contains deliberate failures. Preserve existing controls and tokens first. Where the target already has a suitable dialog, use the headless approval controller. Verify both the side effect and keyboard behavior. A successful local UI test does not verify a real delivery service.
 
 ## Review and correct
 
