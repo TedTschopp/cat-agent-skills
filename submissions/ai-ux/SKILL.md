@@ -41,6 +41,16 @@ For UX232, compare the exact assertion with the source, including author, date, 
 
 Fix confirmed mapping, focus and disclosure defects within authorization using the app’s existing design system. Preserve reviewed assessments. Never invent evidence or silently change an editorial judgment. If source access, scope or prior review is uncertain, propose a separate test and remedy for approval and continue with independent confirmed fixes. The example applications contain deliberate failures. Reuse only the controls or controller.
 
+### Interrupted tasks and recovery
+
+Look up UX253–UX259 individually. In a disposable fixture, preserve unrelated fields on validation errors. Report the exact failed step. Retry eligible failed items only. Review alternatives before applying them. For UX257 lose a response after the fictional order commits, then retry twice. Count durable records and compare operation keys, request revisions and receipts. A second request alone does not prove a duplicate effect. Preserve separate authorized orders.
+
+For UX258 exercise Stop, delayed callbacks, the retry budget and terminal failure. For UX259 keep error codes and permitted next steps explicit. A missing grant must lead to review. Never turn raw diagnostic text into an instruction. Verify permissions in the receiving service.
+
+For UX319 interrupt midway, hold the cursor and resume in context. For UX341 check success, failure and pulses disabled. Simulated timing and transcript tests cannot prove hardware behavior. Keep device, consent and service changes without sufficient evidence as separate proposals. Continue independent confirmed repairs within scope.
+
+Check https://ai-ux.tedt.org/coverage.json against the installed catalog version before citing live coverage. Offline, use each record’s status, web hosts and verified tests. A reference or illustration alone gives no implementation guarantee.
+
 ## Review and correct
 
 1. Reproduce with safe fixtures. Check the initial state, saved choices, accessibility tree, relevant code and resulting state. Include a legitimate lookalike. Screenshots, names and text matches are leads.
