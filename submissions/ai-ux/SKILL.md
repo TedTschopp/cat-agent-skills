@@ -27,6 +27,12 @@ Use UX270 for optional sharing. UX283 is a retired anti-pattern with a correctio
 
 Use UX277 with fictional values. Check the hidden DOM, accessible names, redacted copies, shared preview and focus after hiding. Test a record change, remount and Escape. A visible mask alone cannot prove that a real service filters data. Reuse existing design tokens and controls whenever they meet the behavior checks. Download privacy-components.zip for reusable controls. The example apps include faults for comparison only.
 
+### Permissions and retries
+
+For UX166, inspect the actor, document ID, operation and intended change. For UX178, distinguish a new request from retrying an existing one. In a disposable fixture, approve one read, request a write, change the target and request a second read. Verify the real test effects separately from displayed decisions. Repeat one completed write with its original ID and confirm the effect count stays at one. Compare a different request under the same ID and reject mismatched details. Check cancellation, remount and delayed decisions.
+
+Preserve independent documented grants. A screenshot or a repeated network attempt alone cannot establish a duplicate effect. Propose a test for missing evidence. With permission to fix, continue with independent confirmed repairs. Reuse the app’s working controls or the headless controller in permissions-components.zip. Keep intentional failures in the examples. Never rely on client state to enforce service authorization.
+
 ## Review and correct
 
 1. Reproduce with safe fixtures. Check the initial state, saved choices, accessibility tree, relevant code and resulting state. Include a legitimate lookalike. Screenshots, names and text matches are leads.
