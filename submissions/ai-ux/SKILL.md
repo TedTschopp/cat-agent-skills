@@ -51,6 +51,14 @@ For UX319 interrupt midway, hold the cursor and resume in context. For UX341 che
 
 Check https://ai-ux.tedt.org/coverage.json against the installed catalog version before citing live coverage. Offline, use each record’s status, web hosts and verified tests. A reference or illustration alone gives no implementation guarantee.
 
+### Data sharing and consent
+
+Look up UX265–UX269, UX271–UX276 and UX280 individually. Test with synthetic data in an isolated fixture. Record intended purpose, recipient identity, fields, revision, subject, expiry and the current grant. Inspect actual read and transfer counts. Avoid collecting raw payload values. A label or a screenshot cannot prove a disclosure.
+
+For UX274 approve one provider, change to another and attempt delivery. Confirm that a new recipient needs a fresh decision. A renamed label alone may be the same provider. For UX275 use one vote, a refusal, a changed revision and unanimous agreement. For UX271 withdraw while a job is queued. For UX280 check one instant before the cutoff and at the cutoff. Distinguish new access from an earlier delivered copy.
+
+For UX276 inspect field names in success, negative and unknown outcomes. For UX269 test each choice separately and after reload. For UX266 compare the saved value, copy preview and removal result. Preserve verified prior preferences. Without authority or access to the service, explain the gap and propose a separate test and repair. Never infer permission from an uncertain state. Keep working on unrelated confirmed findings.
+
 ## Review and correct
 
 1. Reproduce with safe fixtures. Check the initial state, saved choices, accessibility tree, relevant code and resulting state. Include a legitimate lookalike. Screenshots, names and text matches are leads.
