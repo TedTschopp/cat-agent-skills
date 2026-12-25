@@ -1,0 +1,17 @@
+{
+  "name": "AI-UX Design Patterns",
+  "description": "Look up 557 interaction patterns and review applications for UX problems. Separate verified fixes from changes that need approval.",
+  "platforms": [
+    "Codex"
+  ],
+  "tags": [
+    "design",
+    "accessibility",
+    "user-experience",
+    "agents"
+  ],
+  "author": "Ted Tschopp",
+  "authorUrl": "https://tedt.org/",
+  "authorGithub": "TedTschopp",
+  "version": "0.1.0"
+}
