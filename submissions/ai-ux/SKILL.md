@@ -59,6 +59,14 @@ For UX274 approve one provider, change to another and attempt delivery. Confirm 
 
 For UX276 inspect field names in success, negative and unknown outcomes. For UX269 test each choice separately and after reload. For UX266 compare the saved value, copy preview and removal result. Preserve verified prior preferences. Without authority or access to the service, explain the gap and propose a separate test and repair. Never infer permission from an uncertain state. Keep working on unrelated confirmed findings.
 
+### Supervise agent work
+
+For plans, impact, recovery terms, warnings and delayed execution, look up UX171–UX175. Use synthetic objects in a private fixture. Change one selected target and then its revision. Compare the displayed scope with the actual approved and executed IDs. Check inherited viewers. Observe calls before, at and after the deadline. Never test by deleting real data or delivering a real export.
+
+For UX177 test an uncertain suggestion, a high score with a protection flag and a missing score. For UX183–UX184 check the unit, spent amount, next reservation and explicit increase. Treat uncertain matches and unverified costs as separate proposals.
+
+For UX187–UX192 compare the receipt with the committed effects. Retry one failed item, reverse only one successful change, introduce a conflicting edit and compare both checkpoint versions. Pause and take control in separate runs. Replay a queued command before and after resuming. Confirm who can write, the last completed item and the exact number of effects. A stopped animation alone proves nothing about the worker. If worker access is unavailable, document the missing evidence, draft a test and wait for approval before changing the uncertain behavior. Continue with confirmed fixes in scope.
+
 ## Review and correct
 
 1. Reproduce with safe fixtures. Check the initial state, saved choices, accessibility tree, relevant code and resulting state. Include a legitimate lookalike. Screenshots, names and text matches are leads.
