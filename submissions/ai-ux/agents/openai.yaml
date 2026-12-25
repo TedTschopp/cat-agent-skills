@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-UX"
+  short_description: "Find design patterns and verify UX corrections"
+  default_prompt: "Use $ai-ux to review this interaction against the catalog and explain issues with supporting evidence."
