@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.3.0
+version: 0.4.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -33,6 +33,12 @@ For UX176, UX508 and UX555, inspect the record’s web section, conditional exce
 Use UX270 for optional sharing. UX283 is a retired anti-pattern with a correction only. Its receipt is evidence of a saved choice and cannot authorize sharing. Verify a fresh profile, a previous opt-in, a previous refusal, a cancelled edit and an account change before proposing a repair. Never infer permission from Continue or a screenshot. Preserve confirmed earlier choices for the same scope.
 
 Use UX277 with fictional values. Check the hidden DOM, accessible names, redacted copies, shared preview and focus after hiding. Test a record change, remount and Escape. A visible mask alone cannot prove that a real service filters data. Reuse existing design tokens and controls whenever they meet the behavior checks. Download privacy-components.zip for reusable controls. The example apps include faults for comparison only.
+
+### Permissions and retries
+
+For UX166, inspect the actor, document ID, operation and intended change. For UX178, distinguish a new request from retrying an existing one. In a disposable fixture, approve one read, request a write, change the target and request a second read. Verify the real test effects separately from displayed decisions. Repeat one completed write with its original ID and confirm the effect count stays at one. Compare a different request under the same ID and reject mismatched details. Check cancellation, remount and delayed decisions.
+
+Preserve independent documented grants. A screenshot or a repeated network attempt alone cannot establish a duplicate effect. Propose a test for missing evidence. With permission to fix, continue with independent confirmed repairs. Reuse the app’s working controls or the headless controller in permissions-components.zip. Keep intentional failures in the examples. Never rely on client state to enforce service authorization.
 
 ## Review and correct
 
