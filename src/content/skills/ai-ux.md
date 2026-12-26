@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.10.0
+version: 0.11.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -95,6 +95,16 @@ For UX260–UX264 and UX504, simulate a conflict, an unconfirmed handoff and a b
 For UX278, UX279, UX281 and UX282, change the trigger, screen context, nearby recipient or audience before use. Test the recipient view, including responses derived from private sources, and inspect fresh reads after revocation. Use fictitious locations and mock devices. Never share real content during verification.
 
 UX284 is a retired marketplace. Treat it as a detection target only. Implement the UX270 correction with optional use off and an independent decline path. Check the destination and fields actually received in a test fixture. Reuse existing controls. If the delivery record is unavailable, describe the proposed check and repair, ask before editing and continue other confirmed work.
+
+### Verify evidence and trust
+
+For UX224–UX229, change the model default after a draft is saved, remove a review event, detach a generated rendition and switch the credential subject. Compare the displayed attribution, artifact and verifier response with the original generation record. A credential about a release cannot establish the truth of a claim.
+
+For UX230–UX239 and UX506, test a second independent source, a mirror, a disagreement and a missing score. Compare the exact claim and passage IDs, dates, denominators and origin groups. Use keyboard, pointer and touch. Reopen a citation, inspect focus and confirm the same claim remains selected. Keep disagreement visible. Do not infer authorship or reliability from a badge.
+
+For UX240–UX249, change one simulated input without writing data. Inspect the public action summary for private fields, list incomplete checks and compare the requested scope with the fields actually changed. Advance the record revision before accepting an edit. Pair observed and simulated results by build and scenario. Check missing counts and small groups separately. Never use a demonstration as release authority or expose private logs.
+
+Preserve the existing design system. Reproduce the failure with disposable records and a legitimate exception, repair confirmed issues in scope and rerun the tests. If a provider response, service receipt or evaluation cannot be checked, explain the proposed change and ask for approval before editing it. Continue independent, confirmed work.
 
 ## Review and correct
 
