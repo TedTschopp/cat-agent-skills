@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.9.0
+version: 0.10.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -85,6 +85,16 @@ For UX179–UX182 and UX507, narrow a tool grant to one target, try a different 
 For UX185–UX186, answer one request, revise another and replay a delayed device response. For UX193 and UX489, compare the chosen edit target, completed work, canceled work and recovery options. Simulate device replies and print actions. Never trigger a real delivery to test a theory.
 
 Keep existing controls and use only the missing behavior from the component package. If you cannot inspect the worker or verify a proposed change, preserve that behavior and request approval with a concrete test and proposed correction. Continue independent, confirmed repairs.
+
+### Verify help, feedback and consent
+
+For UX250–UX252 and UX505, change the active answer or passage during a review. Compare IDs, versions and delivered fields. Keep optional reasons optional. Preserve unrelated conversation and separate a proposed correction from publication. Verify the report receipt and test keyboard dismissal.
+
+For UX260–UX264 and UX504, simulate a conflict, an unconfirmed handoff and a busy queue. Check the exact fields changed, ownership of the case, history carried forward and number of tickets. When evidence is missing, distinguish what is known and exercise the offered follow-up or permitted alternative.
+
+For UX278, UX279, UX281 and UX282, change the trigger, screen context, nearby recipient or audience before use. Test the recipient view, including responses derived from private sources, and inspect fresh reads after revocation. Use fictitious locations and mock devices. Never share real content during verification.
+
+UX284 is a retired marketplace. Treat it as a detection target only. Implement the UX270 correction with optional use off and an independent decline path. Check the destination and fields actually received in a test fixture. Reuse existing controls. If the delivery record is unavailable, describe the proposed check and repair, ask before editing and continue other confirmed work.
 
 ## Review and correct
 
