@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.11.0
+version: 0.12.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -105,6 +105,18 @@ For UX230–UX239 and UX506, test a second independent source, a mirror, a disag
 For UX240–UX249, change one simulated input without writing data. Inspect the public action summary for private fields, list incomplete checks and compare the requested scope with the fields actually changed. Advance the record revision before accepting an edit. Pair observed and simulated results by build and scenario. Check missing counts and small groups separately. Never use a demonstration as release authority or expose private logs.
 
 Preserve the existing design system. Reproduce the failure with disposable records and a legitimate exception, repair confirmed issues in scope and rerun the tests. If a provider response, service receipt or evaluation cannot be checked, explain the proposed change and ask for approval before editing it. Continue independent, confirmed work.
+
+### Inspect context and personalization
+
+Use fictional notes, two same-named projects with different IDs and a second viewer. Work locally with test doubles. Do not connect real accounts, export private history or inspect other users’ records.
+
+For UX080–UX083 compare selected and ready sources, the requested operations, the matching grant and the account used after repair. Keep drafts intact. Verify actual inputs and effects with the service fixture. A connected badge alone proves nothing about permissions.
+
+For UX084–UX089 compare the assembled request with the visible inputs. Test omitted messages, retained instructions, unknown capacity and a change of recipient. Trace one temporary note through the next chat and the personalization store. Never infer log deletion from the absence of a suggestion.
+
+For UX090–UX099, UX488 and UX514 inspect who can read each preference, its source and the latest revision. Test local overrides, edits, removal, undo and switching projects. Distinguish explicit instructions from learned defaults, and pausing learning from deleting data. Compare the transfer preview with the actual keys in the received payload. Verify access after a membership change. Preserve existing controls and design tokens.
+
+If a service receipt, retention rule or authorization decision is unavailable, report the uncertainty and propose a test and correction for approval without applying it. Continue confirmed work in scope.
 
 ## Review and correct
 
