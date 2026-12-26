@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.8.0
+version: 0.9.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -73,6 +73,18 @@ For plans, impact, recovery terms, warnings and delayed execution, look up UX171
 For UX177 test an uncertain suggestion, a high score with a protection flag and a missing score. For UX183–UX184 check the unit, spent amount, next reservation and explicit increase. Treat uncertain matches and unverified costs as separate proposals.
 
 For UX187–UX192 compare the receipt with the committed effects. Retry one failed item, reverse only one successful change, introduce a conflicting edit and compare both checkpoint versions. Pause and take control in separate runs. Replay a queued command before and after resuming. Confirm who can write, the last completed item and the exact number of effects. A stopped animation alone proves nothing about the worker. If worker access is unavailable, document the missing evidence, draft a test and wait for approval before changing the uncertain behavior. Continue with confirmed fixes in scope.
+
+### Choose a helper and control what it can do
+
+For UX158–UX165, identify the action by stable ID, validate its inputs, and trace the named person, helper, destination and job. Compare advertised availability with actual acceptance. Inspect publisher and requested tools before installation. Keep test runs isolated and check for one owner throughout each handoff.
+
+For UX167–UX170, compare the visible mode with effective worker permissions. In a disposable fixture lower the level, remove the supervisor and check a bounded unattended run. Count actual effects, including the first step after each transition. A delayed display may be cosmetic if enforcement is already correct.
+
+For UX179–UX182 and UX507, narrow a tool grant to one target, try a different job and revoke or expire the grant. Compare actual reads and queued work. Separate inherited from direct permissions and draft rules from active rules. Avoid removing legitimate role access or broadening an existing permission.
+
+For UX185–UX186, answer one request, revise another and replay a delayed device response. For UX193 and UX489, compare the chosen edit target, completed work, canceled work and recovery options. Simulate device replies and print actions. Never trigger a real delivery to test a theory.
+
+Keep existing controls and use only the missing behavior from the component package. If you cannot inspect the worker or verify a proposed change, preserve that behavior and request approval with a concrete test and proposed correction. Continue independent, confirmed repairs.
 
 ## Review and correct
 

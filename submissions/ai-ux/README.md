@@ -19,3 +19,5 @@ The website distinguishes reference pages, illustrations and behavior checks. Fo
 [Share a trip plan](https://ai-ux.tedt.org/learn/sharing/) covers twelve consent patterns. Switch recipients, review group decisions, inspect the fields released, and test withdrawal and expiration. [Download the sharing controls](https://ai-ux.tedt.org/downloads/sharing-components.zip). Service outcomes and time are simulated.
 
 [Organize a photo library](https://ai-ux.tedt.org/learn/studio/) covers fourteen supervision patterns. Edit the proposed scope, compare access, stop at a limit, inspect a partial receipt, undo one change and resume from a checkpoint. [Download the agent controls](https://ai-ux.tedt.org/downloads/studio-components.zip). The photos, clock and worker are simulated.
+
+[Run a print desk](https://ai-ux.tedt.org/learn/press/) adds 21 delegation examples. Limit the helper to one proof, try an outdated phone approval or stop a running job. Ask the agent to compare actual test events with the scope you approved. Have it correct proven issues and propose uncertain changes separately.
