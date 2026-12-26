@@ -23,3 +23,5 @@ The website distinguishes reference pages, illustrations and behavior checks. Fo
 [Run a print desk](https://ai-ux.tedt.org/learn/press/) adds 21 delegation examples. Limit the helper to one proof, try an outdated phone approval or stop a running job. Ask the agent to compare actual test events with the scope you approved. Have it correct proven issues and propose uncertain changes separately.
 
 [Get help with a field note](https://ai-ux.tedt.org/learn/field/) covers 15 feedback, recovery and consent decisions. Ask the agent to inspect a support handoff, flag a citation after a revision or change a nearby receiver before dispatch. Use disposable notes and compare actual field names without logging private values. The archived data marketplace is a detection example. Implement its explicit opt-in correction only.
+
+[Check a museum label](https://ai-ux.tedt.org/learn/museum/) adds 25 evidence and trust comparisons. Ask the agent to trace two conflicting dates, remove a duplicate source, inspect an exported mark and recheck a decision after the object changes. Use test records. Keep unverified corrections as proposals and continue independent confirmed repairs.
