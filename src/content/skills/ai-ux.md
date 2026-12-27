@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.12.0
+version: 0.13.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -117,6 +117,16 @@ For UX084–UX089 compare the assembled request with the visible inputs. Test om
 For UX090–UX099, UX488 and UX514 inspect who can read each preference, its source and the latest revision. Test local overrides, edits, removal, undo and switching projects. Distinguish explicit instructions from learned defaults, and pausing learning from deleting data. Compare the transfer preview with the actual keys in the received payload. Verify access after a membership change. Preserve existing controls and design tokens.
 
 If a service receipt, retention rule or authorization decision is unavailable, report the uncertainty and propose a test and correction for approval without applying it. Continue confirmed work in scope.
+
+### Inspect sign-in and security
+
+For UX285–UX304 work with fictional accounts, a local test double and documented provider outcomes. Do not request, collect, paste or log real credentials, biometric images, gestures, links, tokens or recovery answers. Never contact a real account or change an access policy as part of a UI check.
+
+Compare the current workshop, selected member, request and revision with host evidence. Simulate cancellation, delay, expiry, a changed destination and switching members. Confirm unauthorized displays stay covered and pending actions do not replay. Verify keyboard alternatives, focus, readable errors and support for whole-value entry in authorized fixtures.
+
+UX295 is retired. Detect the question and explain its impact. Use the UX294 correction or another service-approved recovery route. Do not add a trivia prompt. UX303 uses a fictional comparison. The archived word-matching variant is historical only. Use the messaging provider’s supported verification flow.
+
+Only the host can confirm verification and enforce access. Treat simulated labels, rendered controls and client-side flags as insufficient evidence of a real service decision. Reuse the existing design system. Fix confirmed UI defects in scope, continue other verified work, and propose unconfirmed changes for approval without applying them. Include the evidence needed to decide.
 
 ## Review and correct
 
