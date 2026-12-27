@@ -35,3 +35,5 @@ The website distinguishes reference pages, illustrations and behavior checks. Fo
 [Pack for a camping trip](https://ai-ux.tedt.org/learn/market/) covers all 21 Shopping and payments patterns. Review a mixed basket, compare offers, decide what an assistant may buy and reconcile a credit. Use fictional data. Verify the host’s receipts and authorization separately and get approval before applying uncertain corrections.
 
 [Design a train timetable](https://ai-ux.tedt.org/learn/blueprint/) covers all 12 design system workflows. Compare a pinned kit with an update, test a long station name and follow a design decision into code. Reuse the application’s components and respect documented exceptions. Repair confirmed problems in scope and get approval for any uncertain change.
+
+[Explore bike trips](https://ai-ux.tedt.org/learn/cycle/) covers all seven data visualization patterns. Check filters, comparison periods, hidden data, event order and prediction intervals. Inspect charts by keyboard and compare their tables with the permitted source records. Continue with verified repairs and seek approval before applying any uncertain changes.
