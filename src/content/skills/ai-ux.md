@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.15.0
+version: 0.16.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -143,6 +143,14 @@ Use UX343–UX358, UX432–UX435 and UX557. Trace the seller, total, item, curre
 In a fixture, delay a receipt, change a price, add a reservation and replay a consumed decision. Verify the authoritative host checks account, merchant, scope, expiry and duplicate requests. Check the invoice against the original line and the renewal against the effective cancellation date. A disabled button cannot prove enforcement. If host evidence is unavailable, propose a test and seek approval before changing that behavior.
 
 Preserve the existing design system and fill only missing controls. Verify the accessible name of the final purchase action, merchant and sponsorship labels, review sources, and keyboard access to editing and declining. Repair confirmed defects within scope and continue with independent checks. Document the impact, exceptions and proposed correction of each uncertain finding. Wait for approval before applying it or publishing a batch.
+
+### Inspect design system workflows
+
+Use UX490–UX498, UX551, UX553 and UX554. Inspect project manifests, component imports, theme tokens, examples and local guidance before generating code. Identify the system, revision and any project-specific variants. Prefer existing components. Add a local adapter or a missing behavior only where the current kit leaves a verified gap. When there is no system, start with accessible native controls and a small local set of colors, spacing, typography and focus styles. Keep shared library changes separate for human review.
+
+Trace one design reference through implementation. Compare the accessible name, keyboard path, focus, busy state, repeated activation and error recovery. Measure a suspected token mismatch against the active variant. Reproduce and correct confirmed issues within scope, rerun regression tests and continue on other independent fixes. Respect a documented exception. If evidence is absent, identify the control, expected and observed behavior, risk, suggested correction, owner and a test. Ask for approval before applying the proposal. Do not treat a wireframe question or a visual match as authorization.
+
+Keep private mockups and review notes within their permitted boundary. Verify processing, storage and telemetry separately. When local execution cannot be confirmed, offer manual review and avoid uploading the design. Test with synthetic data. Keep draft selection, shared library edits and publishing distinct. Submit previews for batch approval.
 
 ## Review and correct
 
