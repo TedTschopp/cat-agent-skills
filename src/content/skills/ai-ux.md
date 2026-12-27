@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.14.0
+version: 0.15.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -135,6 +135,14 @@ Use UX359–UX385, UX502 and UX515 for workflow editing, assignments, comparison
 Trace the current assignment, actor, request, revision, intended recipient and observed result. Simulate a missing branch, a duplicate response, a later reply for a different task and a handoff that was declined. Verify that a reviewer is distinct from an author when independence is claimed. Keep nonconflicting results while holding overlapping edits. Require a current owner and a matching receipt before showing an applied write. A listed tool grants no authority.
 
 Respect the application’s design system. Fix confirmed issues within scope and continue independent verified work. When evidence is missing, describe the harm, legitimate exceptions, proposed correction and the test needed to decide. Obtain approval before applying that correction. Keep rollout, external delivery and real agent calls outside fixture tests.
+
+### Inspect shopping and payments
+
+Use UX343–UX358, UX432–UX435 and UX557. Trace the seller, total, item, currency, purpose and exact revision a shopper reviewed. Separate a saved preference from a purchase, an approval from a charge, and an order request from its receipt. Use synthetic orders and masked references only. Never submit a real order, payment, return or alert as a test.
+
+In a fixture, delay a receipt, change a price, add a reservation and replay a consumed decision. Verify the authoritative host checks account, merchant, scope, expiry and duplicate requests. Check the invoice against the original line and the renewal against the effective cancellation date. A disabled button cannot prove enforcement. If host evidence is unavailable, propose a test and seek approval before changing that behavior.
+
+Preserve the existing design system and fill only missing controls. Verify the accessible name of the final purchase action, merchant and sponsorship labels, review sources, and keyboard access to editing and declining. Repair confirmed defects within scope and continue with independent checks. Document the impact, exceptions and proposed correction of each uncertain finding. Wait for approval before applying it or publishing a batch.
 
 ## Review and correct
 
