@@ -145,6 +145,14 @@ Trace one design reference through implementation. Compare the accessible name, 
 
 Keep private mockups and review notes within their permitted boundary. Verify processing, storage and telemetry separately. When local execution cannot be confirmed, offer manual review and avoid uploading the design. Test with synthetic data. Keep draft selection, shared library edits and publishing distinct. Submit previews for batch approval.
 
+### Check charts and forecasts
+
+For UX468–UX473 and UX484 inspect the authorized query, time window, unit, comparison group and rendering code. Follow one filter change through the dashboard, labels, data table, accessible name and export. Reconcile the parts against the full total. Exercise a zero baseline, a missing sample and a confirmed zero. Select a day and a district without a pointer. Compare counts with rates before calling a map misleading. Test a late event, a retry and an event with no time. Record uncertainty and avoid causal claims from ordering alone.
+
+With fictional data, remove detail permission and inspect cached rows, tooltips, table values and totals for disclosure. Verify the service response separately. A hidden field or a client check cannot establish authorization. For predictions, hold the point estimate steady and change the range across a decision threshold. Check the horizon, coverage label, units and both bounds. Keep operational decisions and consent separate from the estimate.
+
+Use the existing chart library, design system and tokens. Preserve documented comparisons, explicit suppression and intentional missing values. Reproduce confirmed faults, repair within scope and rerun keyboard and data tests. Propose uncertain changes with the affected field, impact, missing evidence and a test. Wait for approval before applying them and continue with independent confirmed repairs.
+
 ## Review and correct
 
 1. Reproduce with safe fixtures. Check the initial state, saved choices, accessibility tree, relevant code and resulting state. Include a legitimate lookalike. Screenshots, names and text matches are leads.
