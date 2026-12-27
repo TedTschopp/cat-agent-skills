@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.13.0
+version: 0.14.0
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -127,6 +127,14 @@ Compare the current workshop, selected member, request and revision with host ev
 UX295 is retired. Detect the question and explain its impact. Use the UX294 correction or another service-approved recovery route. Do not add a trivia prompt. UX303 uses a fictional comparison. The archived word-matching variant is historical only. Use the messaging provider’s supported verification flow.
 
 Only the host can confirm verification and enforce access. Treat simulated labels, rendered controls and client-side flags as insufficient evidence of a real service decision. Reuse the existing design system. Fix confirmed UI defects in scope, continue other verified work, and propose unconfirmed changes for approval without applying them. Include the evidence needed to decide.
+
+### Inspect agent coordination
+
+Use UX359–UX385, UX502 and UX515 for workflow editing, assignments, comparisons, conflicts, handoffs and callable actions. Use small local fixtures. A diagram or a waiting indicator alone cannot show which agent received a payload or changed a record.
+
+Trace the current assignment, actor, request, revision, intended recipient and observed result. Simulate a missing branch, a duplicate response, a later reply for a different task and a handoff that was declined. Verify that a reviewer is distinct from an author when independence is claimed. Keep nonconflicting results while holding overlapping edits. Require a current owner and a matching receipt before showing an applied write. A listed tool grants no authority.
+
+Respect the application’s design system. Fix confirmed issues within scope and continue independent verified work. When evidence is missing, describe the harm, legitimate exceptions, proposed correction and the test needed to decide. Obtain approval before applying that correction. Keep rollout, external delivery and real agent calls outside fixture tests.
 
 ## Review and correct
 
