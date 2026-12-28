@@ -153,6 +153,14 @@ With fictional data, remove detail permission and inspect cached rows, tooltips,
 
 Use the existing chart library, design system and tokens. Preserve documented comparisons, explicit suppression and intentional missing values. Reproduce confirmed faults, repair within scope and rerun keyboard and data tests. Propose uncertain changes with the affected field, impact, missing evidence and a test. Wait for approval before applying them and continue with independent confirmed repairs.
 
+### Review motion and layered controls
+
+For UX474–UX479, UX516, UX538 and UX539, trace the real record, selected view and user preference separately from the effect. With synthetic data, pause decoration, interrupt a transition, replace a message and deliver totals out of order. Check that a confirmed zero survives. Inspect the accessible name, focus order and announcements. A decorative frame must never trigger a host action. Compare the results using keyboard, touch, reduced motion, system colors and solid surfaces.
+
+Check the least readable frame against the actual backdrop. Inspect gradient fallback, clipping, sticky edges and focus under zoom. Distinguish a measured problem from a possible one. A screenshot cannot prove that an animation lacks a pause control, a service authorizes a record or a screen reader announces a message exactly once. Do not collect pointer trails or use private content to test a translucent layer.
+
+Use the product’s existing motion and surface tokens. Repair demonstrated issues within scope and rerun the failing path before moving on. For uncertain cases, explain the impact, propose a change and a verification step, then wait for approval before applying that change. Continue with independent confirmed repairs.
+
 ## Review and correct
 
 1. Reproduce with safe fixtures. Check the initial state, saved choices, accessibility tree, relevant code and resulting state. Include a legitimate lookalike. Screenshots, names and text matches are leads.
