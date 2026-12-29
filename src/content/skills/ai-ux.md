@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.18.1
+version: 0.19.1
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -167,6 +167,12 @@ For UX474–UX479, UX516, UX538 and UX539, trace the real record, selected view 
 Check the least readable frame against the actual backdrop. Inspect gradient fallback, clipping, sticky edges and focus under zoom. Distinguish a measured problem from a possible one. A screenshot cannot prove that an animation lacks a pause control, a service authorizes a record or a screen reader announces a message exactly once. Do not collect pointer trails or use private content to test a translucent layer.
 
 Use the product’s existing motion and surface tokens. Repair demonstrated issues within scope and rerun the failing path before moving on. For uncertain cases, explain the impact, propose a change and a verification step, then wait for approval before applying that change. Continue with independent confirmed repairs.
+
+### Track a run and its events
+
+For UX194–UX204, UX509, UX510 and UX525, trace a synthetic run from its first request through the final acknowledgement. Compare the selected job, step, tool attempt, progress unit and revision with the visible state. Replay a late response, revise the plan and change the amount of work. Elapsed time, predicted time and measured progress answer different questions. Keep terminal outcomes visible. Never put private tool inputs or hidden reasoning in a log.
+
+Test a pending instruction before and after delivery. Hold a dependent step for a decision while independent work proceeds. Reproduce a suspected defect with an isolated fixture before changing the app. Preserve existing controls and styles, and rerun the failing check after each confirmed repair. Where the evidence is incomplete, explain the risk, propose a correction and a test, then wait for approval before making that change. Continue with unrelated verified fixes.
 
 ## Review and correct
 
