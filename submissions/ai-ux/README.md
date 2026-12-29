@@ -39,3 +39,5 @@ The website distinguishes reference pages, illustrations and behavior checks. Fo
 [Explore bike trips](https://ai-ux.tedt.org/learn/cycle/) covers all seven data visualization patterns. Check filters, comparison periods, hidden data, event order and prediction intervals. Inspect charts by keyboard and compare their tables with the permitted source records. Continue with verified repairs and seek approval before applying any uncertain changes.
 
 [Light a night garden](https://ai-ux.tedt.org/learn/glow/) demonstrates nine visual feedback patterns. Pause the lights, interrupt a transition, change a count and adjust a panel. Check both views using reduced motion and a keyboard. Preserve the app’s design system, test confirmed repairs and leave uncertain changes for approval.
+
+[Run a reef survey](https://ai-ux.tedt.org/learn/reef/) covers 14 patterns. Trace a run from the first photo to a delayed result. Expand a compact status, change the expected finish and check what happens while one tag needs a decision.
