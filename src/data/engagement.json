@@ -3,7 +3,7 @@
   "repositories": {
     "microsoft": {
       "repository": "microsoft/cat-agent-skills",
-      "stars": 135
+      "stars": 139
     },
     "local": {
       "repository": "TedTschopp/cat-agent-skills",
