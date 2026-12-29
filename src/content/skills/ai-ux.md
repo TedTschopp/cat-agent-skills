@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.18.0
+version: 0.18.1
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
