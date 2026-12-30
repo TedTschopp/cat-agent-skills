@@ -41,3 +41,5 @@ The website distinguishes reference pages, illustrations and behavior checks. Fo
 [Light a night garden](https://ai-ux.tedt.org/learn/glow/) demonstrates nine visual feedback patterns. Pause the lights, interrupt a transition, change a count and adjust a panel. Check both views using reduced motion and a keyboard. Preserve the app’s design system, test confirmed repairs and leave uncertain changes for approval.
 
 [Run a reef survey](https://ai-ux.tedt.org/learn/reef/) covers 14 patterns. Trace a run from the first photo to a delayed result. Expand a compact status, change the expected finish and check what happens while one tag needs a decision.
+
+[Manage a bird count](https://ai-ux.tedt.org/learn/watch/) covers 12 patterns. Follow a reported sighting back to its evidence. Check a handoff while away, change the next survey and withdraw permission before simulating arrival.
