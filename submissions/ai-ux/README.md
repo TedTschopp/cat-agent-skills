@@ -43,3 +43,5 @@ The website distinguishes reference pages, illustrations and behavior checks. Fo
 [Run a reef survey](https://ai-ux.tedt.org/learn/reef/) covers 14 patterns. Trace a run from the first photo to a delayed result. Expand a compact status, change the expected finish and check what happens while one tag needs a decision.
 
 [Manage a bird count](https://ai-ux.tedt.org/learn/watch/) covers 12 patterns. Follow a reported sighting back to its evidence. Check a handoff while away, change the next survey and withdraw permission before simulating arrival.
+
+[Plan a night of observations](https://ai-ux.tedt.org/learn/orbit/) covers 9 patterns. Try a competing reservation before processing the images. Inspect the revised quote, reset time, projection and result age.
