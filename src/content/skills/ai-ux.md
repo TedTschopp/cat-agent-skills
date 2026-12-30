@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.20.1
+version: 0.21.1
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -179,6 +179,12 @@ Test a pending instruction before and after delivery. Hold a dependent step for 
 For UX205–UX214, UX485 and UX486, follow the job ID from a live event to the returned result. Check that an old trace cannot replay an action. Inspect changes since the last acknowledged visit and identify the outstanding decision, owner and due time. Try delivering a status event twice. Check opt-in, revocation and the selected destination with synthetic events.
 
 Use a local clock and a fake geographic boundary. Exercise an overnight window, a repeated boundary crossing, a full schedule and an event that arrives after cancellation. Check the intended zone and the next actual run. Never request real location data or send a notification to test the interface. Preserve existing scheduling controls, repair reproducible defects within scope, and propose uncertain changes without applying them.
+
+### Check consumption, pricing and saved results
+
+For UX215–UX223, use a local ledger and test clock. Keep the current request separate from accumulated usage. Reconcile charges by receipt ID, including omissions, retries and concurrent holds. Change the scope after a quote. Verify what the person can revise or cancel before consuming any allowance. Treat an unknown charge as unknown and recheck the actual limit at dispatch.
+
+Check a reset boundary, a late dashboard response, gaps in a forecast and a cached result after both a source edit and an account change. Performance advice must explain a measured cost and tradeoff. Keep it optional and compare like workloads before and after. Never perform a real purchase or paid run as a test.
 
 ## Review and correct
 
