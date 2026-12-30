@@ -167,6 +167,12 @@ For UX194–UX204, UX509, UX510 and UX525, trace a synthetic run from its first 
 
 Test a pending instruction before and after delivery. Hold a dependent step for a decision while independent work proceeds. Reproduce a suspected defect with an isolated fixture before changing the app. Preserve existing controls and styles, and rerun the failing check after each confirmed repair. Where the evidence is incomplete, explain the risk, propose a correction and a test, then wait for approval before making that change. Continue with unrelated verified fixes.
 
+### Review background work and scheduled actions
+
+For UX205–UX214, UX485 and UX486, follow the job ID from a live event to the returned result. Check that an old trace cannot replay an action. Inspect changes since the last acknowledged visit and identify the outstanding decision, owner and due time. Try delivering a status event twice. Check opt-in, revocation and the selected destination with synthetic events.
+
+Use a local clock and a fake geographic boundary. Exercise an overnight window, a repeated boundary crossing, a full schedule and an event that arrives after cancellation. Check the intended zone and the next actual run. Never request real location data or send a notification to test the interface. Preserve existing scheduling controls, repair reproducible defects within scope, and propose uncertain changes without applying them.
+
 ## Review and correct
 
 1. Reproduce with safe fixtures. Check the initial state, saved choices, accessibility tree, relevant code and resulting state. Include a legitimate lookalike. Screenshots, names and text matches are leads.
