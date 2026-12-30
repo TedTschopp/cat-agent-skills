@@ -7,7 +7,7 @@ tags: [design, accessibility, user-experience, agents]
 author: Ted Tschopp
 authorUrl: "https://tedt.org/"
 authorGithub: TedTschopp
-version: 0.19.1
+version: 0.20.1
 bundle: bundles/ai-ux.zip
 ---
 # AI-UX
@@ -173,6 +173,12 @@ Use the product’s existing motion and surface tokens. Repair demonstrated issu
 For UX194–UX204, UX509, UX510 and UX525, trace a synthetic run from its first request through the final acknowledgement. Compare the selected job, step, tool attempt, progress unit and revision with the visible state. Replay a late response, revise the plan and change the amount of work. Elapsed time, predicted time and measured progress answer different questions. Keep terminal outcomes visible. Never put private tool inputs or hidden reasoning in a log.
 
 Test a pending instruction before and after delivery. Hold a dependent step for a decision while independent work proceeds. Reproduce a suspected defect with an isolated fixture before changing the app. Preserve existing controls and styles, and rerun the failing check after each confirmed repair. Where the evidence is incomplete, explain the risk, propose a correction and a test, then wait for approval before making that change. Continue with unrelated verified fixes.
+
+### Review background work and scheduled actions
+
+For UX205–UX214, UX485 and UX486, follow the job ID from a live event to the returned result. Check that an old trace cannot replay an action. Inspect changes since the last acknowledged visit and identify the outstanding decision, owner and due time. Try delivering a status event twice. Check opt-in, revocation and the selected destination with synthetic events.
+
+Use a local clock and a fake geographic boundary. Exercise an overnight window, a repeated boundary crossing, a full schedule and an event that arrives after cancellation. Check the intended zone and the next actual run. Never request real location data or send a notification to test the interface. Preserve existing scheduling controls, repair reproducible defects within scope, and propose uncertain changes without applying them.
 
 ## Review and correct
 
